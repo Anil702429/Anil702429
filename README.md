@@ -1,322 +1,86 @@
 <div align="center">
 
-# 👋 Hi, I'm Anil Rijal
+# Hi, I'm Anil Rijal 👋
 
-### Python & Django Developer · Backend Developer · CSIT Student
+### Python & Django Developer | CSIT Student | Aspiring Full-Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+practical+software;Python+%26+Django+Developer;Backend+%26+Full-Stack+Development;Turning+ideas+into+working+products." alt="Typing animation">
+I build web applications with Python and Django, and I'm developing my skills in backend engineering, REST APIs, databases, and modern frontend development.
 
-<br>
-
-<a href="https://anilrijal.info.np">
-<img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-</a>
-&nbsp;
-<a href="https://github.com/Anil702429">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-&nbsp;
-<a href="https://www.instagram.com/anilrijal980/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Anil702429&style=flat-square&color=00D9FF" alt="Profile views">
+[![Portfolio](https://img.shields.io/badge/Portfolio-anilrijal.info.np-0ea5e9?style=for-the-badge)](https://anilrijal.info.np)
+[![GitHub](https://img.shields.io/badge/GitHub-Anil702429-181717?style=for-the-badge&logo=github)](https://github.com/Anil702429)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="68%" valign="top">
+## About Me
 
-## 🧑‍💻 About Me
+- 🎓 Computer Science student (B.Sc. CSIT).
+- 🐍 Focused on Python and Django development.
+- 🔌 Interested in building REST APIs and database-driven applications.
+- 🌱 Currently learning JavaScript and progressing towards React.
+- 💼 Interested in Python/Django internships and junior developer opportunities.
+- 🇳🇵 Based in Nepal.
 
-I'm **Anil Rijal**, a CSIT student and developer from Nepal focused on **Python, Django, backend development, and practical web applications**.
+## Tech Stack
 
-I enjoy building software that solves real problems — from academic platforms and booking systems to personal products and APIs.
+**Backend**
 
-My development approach is simple:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat)
 
-> **Understand the problem → design the solution → build it → test it → improve it.**
+**Frontend**
 
-I'm particularly interested in:
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
-- 🐍 Python & Django development
-- 🔌 REST API development
-- 🗄️ Database-driven applications
-- 🌐 Full-stack web development
-- 📱 Exploring mobile development
-- 🚀 Turning ideas into usable products
+**Databases and Tools**
 
-</td>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-<td width="32%" align="center" valign="middle">
+## Featured Projects
 
-<img src="https://avatars.githubusercontent.com/Anil702429" width="170" alt="Anil Rijal">
+### 🎬 [NepFlix — Movie Ticket Booking System](https://github.com/Anil702429/NepFlix)
 
-<br><br>
+A Django web application for browsing movies, viewing showtimes, selecting seats, and managing bookings.
 
-**Python & Django Developer**
+**Project areas:** Django apps and models, user authentication, movie reviews, seat booking, booking cancellation, and an analytics dashboard.
 
-🇳🇵 Nepal
+**Important:** The current booking checkout contains simulated payment-success flows. Do not use it for real transactions.
 
-<br><br>
+### 📚 [CSIT_GOD](https://github.com/Anil702429/CSIT_GOD)
 
-<a href="https://anilrijal.info.np">
-<img src="https://img.shields.io/badge/Visit_Portfolio-00D9FF?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio">
-</a>
+A Django-based academic resource project. See the repository for its current implementation and documentation.
 
-</td>
-</tr>
-</table>
+### 💻 [Developer Portfolio](https://anilrijal.info.np/)
 
----
+My personal developer portfolio, built with Next.js, React, TypeScript, Tailwind CSS, Prisma, and Supabase.
 
-## ⚙️ Tech Stack
+[View source code](https://github.com/Anil702429/Portfolio)
 
-### Backend
+## Currently Learning
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="42" alt="Django">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/djangorest/djangorest-original.svg" width="42" alt="Django REST Framework">
-</p>
+- Strengthening Python and Django fundamentals.
+- Building and documenting REST APIs.
+- Database design and PostgreSQL.
+- Modern JavaScript and React.
+- Testing, debugging, and deployment practices.
 
-`Python` · `Django` · `Django REST Framework` · `REST APIs`
+## Connect
 
-### Frontend
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" alt="HTML5">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" alt="CSS3">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="42" alt="Bootstrap">
-</p>
-
-`HTML` · `CSS` · `JavaScript` · `Bootstrap`
-
-### Database & Tools
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" alt="PostgreSQL">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="42" alt="Vercel">
-</p>
-
-`PostgreSQL` · `SQLite` · `Git` · `GitHub` · `Vercel`
+- 🌐 [Portfolio](https://anilrijal.info.np/)
+- 💻 [GitHub](https://github.com/Anil702429)
 
 ---
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🎬 NepFlix
-
-**Movie Ticket Booking Platform**
-
-A Django-based movie booking platform focused on a practical end-to-end booking experience.
-
-**Features**
-
-- 🎟️ Interactive seat booking
-- ⭐ Reviews & ratings
-- 💳 Payment integration
-- 💎 Membership system
-- 💰 Cancellation & refunds
-- 📊 Analytics
-
-**Built with**
-
-`Python` · `Django` · `JavaScript`
-
-<br>
-
-<a href="https://github.com/Anil702429/NepFlix">
-<img src="https://img.shields.io/badge/View_Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="NepFlix source code">
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📸 Photography Portfolio
-
-**Responsive Personal Portfolio**
-
-A responsive photography portfolio built to showcase creative work through a clean and interactive interface.
-
-**Features**
-
-- 🌙 Dark / light theme
-- 📱 Responsive design
-- ⚡ PWA support
-- ✨ Interactive animations
-- 🖼️ Project showcase
-- 🌐 Custom domain
-
-**Built with**
-
-`HTML` · `CSS` · `JavaScript`
-
-<br>
-
-<a href="https://github.com/Anil702429/Portfolio">
-<img src="https://img.shields.io/badge/View_Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Photography portfolio source code">
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 📚 CSIT GOD
-
-**Academic Resource Platform**
-
-A Django-based platform focused on organizing learning materials and resources for CSIT students.
-
-**Focus**
-
-- 📖 Study resources
-- 📝 Academic materials
-- 🔎 Organized content
-- 🌐 Web-based learning
-
-**Built with**
-
-`Python` · `Django` · `JavaScript`
-
-<br>
-
-<a href="https://github.com/Anil702429/CSIT_GOD">
-<img src="https://img.shields.io/badge/View_Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="CSIT GOD source code">
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📱 Flutter Learning
-
-**Flutter & Dart Practice**
-
-A practical learning repository documenting my progress with Flutter and Dart through implementations and experiments.
-
-**Focus**
-
-- 📱 Flutter fundamentals
-- 🎯 Dart programming
-- 🧩 Practical implementations
-- 📈 Continuous learning
-
-<br>
-
-<a href="https://github.com/Anil702429/Flutter_tutorial">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Flutter tutorial repository">
-</a>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🛠️ Other Work
-
-I also maintain smaller projects and learning repositories covering:
-
-`Web Technology` · `Python` · `Django` · `Flutter` · `JavaScript` · `Database Systems`
-
-<a href="https://github.com/Anil702429?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=white" alt="All repositories">
-</a>
-
----
-
-## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Anil702429&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" height="170" alt="GitHub statistics">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anil702429&layout=compact&hide_border=true&langs_count=8" height="170" alt="Top languages">
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Anil702429/Anil702429/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake">
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```text
-Python & Django       ████████████████████  Building
-Backend Development   ███████████████████░  Building
-REST APIs             ██████████████████░░  Improving
-PostgreSQL            ████████████████░░░░  Improving
-Flutter               █████████████░░░░░░░  Learning
-Production Deployment ████████████░░░░░░░░  Learning
-```
-
-I'm currently focused on becoming stronger at **backend architecture, database design, API development, and deploying real-world applications**.
-
----
-
-## 💼 Open To
-
-- 💻 Backend development opportunities
-- 🌐 Full-stack projects
-- 🤝 Open-source collaboration
-- 🚀 Building practical products
-- 📚 Learning from experienced developers
-
----
-
-## 📫 Connect
-
-<div align="center">
-
-<a href="https://anilrijal.info.np">
-<img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-</a>
-
-<a href="https://github.com/Anil702429">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<a href="https://www.instagram.com/anilrijal980/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### `Build it. Break it. Understand it. Improve it.`
-
-**Thanks for visiting my profile.**
+*Learn consistently. Build carefully. Improve continuously.*
 
 </div>
